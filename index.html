@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flickseat • Movie tickets</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap row">
+<button class="logo" onclick="go(0)" id="brand"></button>
+<nav>
+  <button onclick="go(0)">Movies</button>
+  <button onclick="go(1)">Watchlist</button>
+  <button onclick="go(2)">My tickets</button></nav>
+<label class="search"><input id="query" type="search" placeholder="Search movies..." aria-label="Search movies"></label>
+<label class="location"><select id="city" aria-label="Cinema city">
+    <option>Chicago</option>
+    <option>New York</option>
+    <option>Austin</option></select></label>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-label="Featured movies"></section>
+<div class="bar row"><h2 id="heading"></h2><label class="filter"><select id="genre" aria-label="Genre">
+    <option>All genres</option></select></label></div>
+<section id="results" aria-live="polite"></section>
+</main>
+<dialog aria-labelledby="title"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
